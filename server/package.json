@@ -1,0 +1,1 @@
+{"name":"shoecalc-server","type":"module","scripts":{"start":"node index.js"},"dependencies":{"express":"^4.19.2","mongoose":"^8.5.0"}}
