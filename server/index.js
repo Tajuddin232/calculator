@@ -6,7 +6,7 @@ import { fileURLToPath } from 'url';
 
 const app = express();
 app.use(express.json({ limit: '10kb' }));
-await mongoose.connect(process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/shoecalc');
+await mongoose.connect(process.env.MONGO_URI || 'mongodb://tajuddinsyed2005_db_user:cpn1ctQVtRYMCiT9@ac-vawbtm2-shard-00-00.qwbsiir.mongodb.net:27017,ac-vawbtm2-shard-00-01.qwbsiir.mongodb.net:27017,ac-vawbtm2-shard-00-02.qwbsiir.mongodb.net:27017/?ssl=true&replicaSet=atlas-uh2q07-shard-0&authSource=admin&compressors=zlib');
 
 const Sale = mongoose.model('Sale', new mongoose.Schema({
   purchasePrice: { type: Number, required: true, min: 0 },
